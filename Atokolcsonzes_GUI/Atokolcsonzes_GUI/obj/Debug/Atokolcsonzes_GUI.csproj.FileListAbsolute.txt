@@ -1,0 +1,11 @@
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\bin\Debug\Atokolcsonzes_GUI.exe.config
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\bin\Debug\Atokolcsonzes_GUI.exe
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\bin\Debug\Atokolcsonzes_GUI.pdb
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\obj\Debug\Atokolcsonzes_GUI.csproj.AssemblyReference.cache
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\obj\Debug\Atokolcsonzes_GUI.Form1.resources
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\obj\Debug\Atokolcsonzes_GUI.Properties.Resources.resources
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\obj\Debug\Atokolcsonzes_GUI.csproj.GenerateResource.cache
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\obj\Debug\Atokolcsonzes_GUI.csproj.CoreCompileInputs.cache
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\obj\Debug\Atokolcsonzes_GUI.exe
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\obj\Debug\Atokolcsonzes_GUI.pdb
+C:\Users\kiral\Desktop\2026-05-19\Atokolcsonzes_GUI\Atokolcsonzes_GUI\bin\Debug\kolcsonzesek.csv

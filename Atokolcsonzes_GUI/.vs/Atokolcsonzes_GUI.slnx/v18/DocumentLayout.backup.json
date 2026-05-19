@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiral\\Desktop\\2026-05-19\\Atokolcsonzes_GUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A4A4DBF-B43E-4C95-97D0-C5E8EC09B389}|Atokolcsonzes_GUI\\Atokolcsonzes_GUI.csproj|c:\\users\\kiral\\desktop\\2026-05-19\\atokolcsonzes_gui\\atokolcsonzes_gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A4A4DBF-B43E-4C95-97D0-C5E8EC09B389}|Atokolcsonzes_GUI\\Atokolcsonzes_GUI.csproj|solutionrelative:atokolcsonzes_gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A4A4DBF-B43E-4C95-97D0-C5E8EC09B389}|Atokolcsonzes_GUI\\Atokolcsonzes_GUI.csproj|C:\\Users\\kiral\\Desktop\\2026-05-19\\Atokolcsonzes_GUI\\atokolcsonzes_gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8A4A4DBF-B43E-4C95-97D0-C5E8EC09B389}|Atokolcsonzes_GUI\\Atokolcsonzes_GUI.csproj|solutionrelative:atokolcsonzes_gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\kiral\\Desktop\\2026-05-19\\Atokolcsonzes_GUI\\Atokolcsonzes_GUI\\Form1.cs",
+              "RelativeDocumentMoniker": "Atokolcsonzes_GUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\kiral\\Desktop\\2026-05-19\\Atokolcsonzes_GUI\\Atokolcsonzes_GUI\\Form1.cs",
+              "RelativeToolTip": "Atokolcsonzes_GUI\\Form1.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAmwJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:11:15.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kiral\\Desktop\\2026-05-19\\Atokolcsonzes_GUI\\Atokolcsonzes_GUI\\Form1.cs",
+              "RelativeDocumentMoniker": "Atokolcsonzes_GUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\kiral\\Desktop\\2026-05-19\\Atokolcsonzes_GUI\\Atokolcsonzes_GUI\\Form1.cs [Design]",
+              "RelativeToolTip": "Atokolcsonzes_GUI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:03:57.352Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

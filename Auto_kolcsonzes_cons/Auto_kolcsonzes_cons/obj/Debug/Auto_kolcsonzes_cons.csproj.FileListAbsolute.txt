@@ -1,0 +1,8 @@
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\bin\Debug\kolcsonzesek.csv
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\bin\Debug\Auto_kolcsonzes_cons.exe.config
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\bin\Debug\Auto_kolcsonzes_cons.exe
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\bin\Debug\Auto_kolcsonzes_cons.pdb
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\obj\Debug\Auto_kolcsonzes_cons.csproj.AssemblyReference.cache
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\obj\Debug\Auto_kolcsonzes_cons.csproj.CoreCompileInputs.cache
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\obj\Debug\Auto_kolcsonzes_cons.exe
+C:\Users\kiral\Desktop\2026-05-19\Auto_kolcsonzes_cons\Auto_kolcsonzes_cons\obj\Debug\Auto_kolcsonzes_cons.pdb
